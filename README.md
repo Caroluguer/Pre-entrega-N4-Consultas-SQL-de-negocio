@@ -28,16 +28,18 @@ Se desarrollaron consultas orientadas al análisis comercial:
 2. **Ranking de productos:** identifica los productos con mayor facturación.
 3. **Clientes recurrentes:** permite reconocer a los clientes con más compras.
 4. **Análisis de productos:** compara la facturación de cada producto con el promedio general.
-
+   
 ## Resultados principales
+El análisis de las ventas correspondientes a marzo de 2024 permitió identificar los siguientes indicadores:
 
-En el análisis de marzo de 2024 se obtuvo:
+- **Facturación total:** $6.444.
+- **Cantidad de pedidos:** 10.
+- **Ticket promedio:** $644,40.
+- **Producto con mayor facturación:** Laptop Pro 15, con $3.600.
+- **Producto con mayor cantidad de unidades vendidas:** Mouse Inalámbrico, con 13 unidades.
 
-- Facturación total: $6.444.
-- Cantidad de pedidos: 10.
-- Ticket promedio: $644,40.
-- El producto con mayor facturación fue Laptop Pro 15, con $3.600.
-- El producto con mayor cantidad de unidades vendidas fue Mouse Inalámbrico, con 13 unidades.
+Estos resultados permiten observar que el producto de mayor valor económico no necesariamente es el más vendido en cantidad de unidades. 
+Esta diferencia aporta información relevante para analizar el comportamiento comercial y definir posibles estrategias de venta.
 
 ## Conclusión
 
