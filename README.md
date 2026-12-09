@@ -11,12 +11,14 @@ Este proyecto consiste en el análisis de datos comerciales de RetailPro mediant
 
 ## Estructura de la base de datos
 
-La base de datos utilizada es `Ventas_Tech_DB` y está compuesta por las siguientes tablas:
+La base de datos `Ventas_Tech_DB` utiliza un modelo relacional compuesto por cuatro tablas vinculadas entre sí:
 
-- **categorias:** contiene las categorías de productos.
-- **clientes:** almacena la información de los clientes.
-- **productos:** contiene los productos disponibles y sus precios.
-- **ventas:** registra las operaciones comerciales realizadas.
+- **categorias:** identifica y clasifica los productos según su categoría.
+- **clientes:** almacena los datos de los clientes que realizan compras.
+- **productos:** contiene la información de los productos comercializados y sus precios.
+- **ventas:** registra las operaciones, incluyendo el producto vendido, la cantidad, el precio unitario, el cliente y la fecha de venta.
+
+La relación entre estas tablas permite integrar la información y realizar consultas para analizar las ventas desde distintas perspectivas.
 
 ## Consultas SQL desarrolladas
 
