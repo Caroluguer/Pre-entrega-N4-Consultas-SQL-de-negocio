@@ -1,8 +1,7 @@
 # Proyecto RetailPro – Consultas SQL de negocio
 
 ## Descripción del proyecto
-Este proyecto tiene como objetivo analizar información comercial de una empresa ficticia mediante consultas SQL, para obtener 
-indicadores que permitan comprender el comportamiento de las ventas y apoyar la toma de decisiones de negocio.
+Este proyecto consiste en el análisis de datos comerciales de RetailPro mediante SQL. A partir de una base de datos relacional, se realizan consultas para analizar la facturación, el comportamiento de los clientes y el desempeño de los productos, generando información que facilite la toma de decisiones comerciales.
 
 ## Herramientas utilizadas
 
